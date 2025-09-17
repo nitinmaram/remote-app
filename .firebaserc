@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "microfrontend-poc-wipro"
+  },
+  "targets": {
+    "microfrontend-poc-wipro": {
+      "hosting": {
+        "remote": [
+          "microfrontend-poc-wipro-remote"
+        ]
+      }
+    }
+  }
+}
